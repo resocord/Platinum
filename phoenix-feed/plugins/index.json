@@ -156,13 +156,6 @@
     "format": "wasm"
   },
   {
-    "name": "EquiTweaks",
-    "description": "Small tweaks: account standing button, no bullet points, skip server onboarding • تعديلات صغيرة: زر حالة الحساب، بدون نقاط القوائم، تخطي ترحيب السيرفرات",
-    "platform": "windows",
-    "format": "js",
-    "recommended": true
-  },
-  {
     "name": "FakeDeafen",
     "description": "Others see you deafened, muted or on camera while you still hear and talk, with a button by Mute • يظهر للآخرين أنك مسكّر السماعة أو المايك وأنت تسمع وتتكلم عادي، مع زر بجانب كتم الصوت",
     "platform": "windows",
