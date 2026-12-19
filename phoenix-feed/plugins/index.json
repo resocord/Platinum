@@ -45,12 +45,6 @@
     "format": "wasm"
   },
   {
-    "name": "BetterMutualServers",
-    "description": "Mutual servers with each one's join date and roles, from the user right-click menu • السيرفرات المشتركة مع تاريخ الانضمام والرتب من قائمة الزر الأيمن",
-    "platform": "windows",
-    "format": "js"
-  },
-  {
     "name": "BetterNotifications",
     "description": "Message alerts as cards inside Discord, only from the chats you pick, with or without the text • تنبيهات الرسائل كبطاقات داخل ديسكورد، فقط من المحادثات التي تختارها، مع نص الرسالة أو بدونه",
     "platform": "windows",
@@ -163,7 +157,7 @@
   },
   {
     "name": "EquiTweaks",
-    "description": "Small tweaks: account standing button, no bullet points, skip server onboarding, Xbox and Epic profile links • تعديلات صغيرة: زر حالة الحساب، بدون نقاط القوائم، تخطي ترحيب السيرفرات، روابط ملفات Xbox وEpic",
+    "description": "Small tweaks: account standing button, no bullet points, skip server onboarding • تعديلات صغيرة: زر حالة الحساب، بدون نقاط القوائم، تخطي ترحيب السيرفرات",
     "platform": "windows",
     "format": "js",
     "recommended": true
