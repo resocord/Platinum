@@ -669,13 +669,6 @@
     "format": "wasm"
   },
   {
-    "name": "StreamJoinAnimation",
-    "description": "Plays the stream intro with its subtitle when you open a listed person's stream • يشغّل مقدمة البث مع ترجمتها عند فتحك بث شخص من القائمة",
-    "platform": "windows",
-    "format": "js",
-    "required": true
-  },
-  {
     "name": "Surveillance",
     "description": "A local live log of people and servers you pick: messages, edits, deletes, voice, status, activities and profile changes • سجل محلي مباشر لأشخاص وسيرفرات تختارهم: الرسائل والتعديل والحذف والصوت والحالة والأنشطة وتغييرات الملف",
     "platform": "windows",
