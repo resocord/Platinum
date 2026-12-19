@@ -1,0 +1,796 @@
+[
+  {
+    "name": "AlwaysExpandRoles",
+    "description": "Always expands the role list in profile popouts (Desktop) • يفتح قائمة الرتب كاملة دائماً في نافذة البروفايل",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "AlwaysSuper",
+    "description": "Sends every reaction you add as a super reaction • يرسل كل تفاعل تضيفه كتفاعل سوبر",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "AnonymiseFileNames",
+    "description": "Gives uploads random names; file contents stay the same • تغيير أسماء الملفات المرفوعة لأسماء عشوائية",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
+    "name": "AntiLog",
+    "description": "Deletes your message so other people's message loggers keep a block note instead of it • حذف رسالتك بحيث تحفظ برامج تسجيل الرسائل لدى الآخرين ملاحظة حجب بدلاً منها",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "BetterActivities",
+    "description": "Shows activity icons in the member list and all of someone's activities from their right-click menu • يعرض أيقونات الأنشطة في قائمة الأعضاء وكل أنشطة الشخص من قائمة الزر الأيمن",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "BetterBlockedUsers",
+    "description": "A searchable list of the people you blocked, with profile, copy ID and unblock • قائمة قابلة للبحث بالأشخاص الذين حظرتهم مع الملف الشخصي ونسخ المعرّف وفك الحظر",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "BetterFolders",
+    "description": "Shows open server folders in a column beside the server list and opens or closes folders as you move between servers (Desktop) • يعرض مجلدات السيرفرات المفتوحة في عمود بجانب قائمة السيرفرات",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "BetterMutualServers",
+    "description": "Mutual servers with each one's join date and roles, from the user right-click menu • السيرفرات المشتركة مع تاريخ الانضمام والرتب من قائمة الزر الأيمن",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
+    "name": "BetterNotifications",
+    "description": "Message alerts as cards inside Discord, only from the chats you pick, with or without the text • تنبيهات الرسائل كبطاقات داخل ديسكورد، فقط من المحادثات التي تختارها، مع نص الرسالة أو بدونه",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
+    "name": "BiggerStreamPreview",
+    "description": "Opens the preview of someone's stream full size from the menu on them (Desktop) • يفتح معاينة بث الشخص بالحجم الكامل من قائمته",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "BlockKeywords",
+    "description": "Hides messages containing words or patterns you choose • يخفي الرسائل اللي فيها كلمات أو أنماط تختارها",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "BlurNSFW",
+    "description": "Blurs images, videos, and GIFs in NSFW channels until clicked • يغبّش الصور والفيديو في رومات +18 حتى تضغط عليها",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "CallTimer",
+    "description": "Shows how long you and everyone else have been in voice: your call in the voice panel under its room, others in the member list • يعرض مدة وجودك ووجود الآخرين في الصوت: مكالمتك في لوحة الصوت تحت اسم الروم والآخرين في قائمة الأعضاء",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "ClearURLs",
+    "description": "Removes tracking tags (utm_, fbclid, si…) from links you send • حذف معلمات التتبع من الروابط قبل الإرسال",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
+    "name": "CollapseChannels",
+    "description": "Collapses the channel list to the server rail and brings it back, from a header button or a shortcut • يطوي قائمة الرومات ويرجعها من زر أو اختصار",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "CopyUserURLs",
+    "description": "Adds Copy User URL to user and message menus • يضيف نسخ رابط المستخدم لقائمة المستخدم والرسالة",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "CtrlEnterSend",
+    "description": "Enter starts a new line and Ctrl+Enter sends (Desktop) • Enter يبدأ سطر جديد و Ctrl+Enter يرسل",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "CustomFolderIcons",
+    "description": "Shows a picture from a link in place of a server folder's grid of server icons (Desktop, links only) • صورة من رابط بدل أيقونات السيرفرات في المجلد",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "DeArrow",
+    "description": "Replaces YouTube titles and thumbnails in embeds using DeArrow • يستبدل عناوين وصور يوتيوب في التضمينات عبر DeArrow",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "DesktopThemes",
+    "description": "Live .theme.css themes on Desktop Phoenix • ثيمات ‎.theme.css تتغير مباشرة",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "DisableCallIdle",
+    "description": "Stops Discord from leaving a DM call after 3 minutes alone and from moving idle members to the AFK channel • يمنع ديسكورد من فصلك من مكالمة الخاص بعد 3 دقائق وحدك ومن نقلك إلى قناة الخمول",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "DiscTools",
+    "description": "Disc-Tools in the user right-click menu: username history, account checker and user lookup (your own Disc-Tools key) • أدوات Disc-Tools من قائمة الزر الأيمن: الأسماء السابقة وفحص الحساب والبحث عن المستخدم (بمفتاحك الخاص)",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
+    "name": "Disguise",
+    "description": "Make chosen people look like someone else on your screen, or just give them another name; only you see it • اجعل أشخاصاً معينين يظهرون عندك بهوية حساب آخر أو باسم مختلف، والتغيير عندك فقط",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "DoubleClickVoiceChannel",
+    "description": "Requires double-clicking a voice channel to join it instead of a single click • دخول الروم الصوتي بضغطتين بدل ضغطة وحدة",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "DragVoiceTiles",
+    "description": "Drag someone's call tile onto a voice channel to move them there, or a name from the channel list onto the call to pull them in. Needs Move Members • اسحب بطاقة شخص في المكالمة إلى قناة صوتية لنقله إليها، أو اسحب اسماً من قائمة القنوات إلى المكالمة لسحبه إليك. يحتاج صلاحية نقل الأعضاء",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
+    "name": "EmojiSpam",
+    "description": "Reacts to a message with a series of emojis, or spells a word in letter emojis • يتفاعل على رسالة بسلسلة إيموجي أو يكتب كلمة بحروف",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "EquiTweaks",
+    "description": "Small tweaks: account standing button, no bullet points, skip server onboarding, Xbox and Epic profile links • تعديلات صغيرة: زر حالة الحساب، بدون نقاط القوائم، تخطي ترحيب السيرفرات، روابط ملفات Xbox وEpic",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "FakeDeafen",
+    "description": "Others see you deafened, muted or on camera while you still hear and talk, with a button by Mute • يظهر للآخرين أنك مسكّر السماعة أو المايك وأنت تسمع وتتكلم عادي، مع زر بجانب كتم الصوت",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "FakeDM",
+    "description": "Adds fake messages and calls to a DM or group DM, seen only by you, with a button in the message box • يضيف رسائل ومكالمات وهمية في الخاص أو القروب تظهر عندك فقط، بزر في مربع الكتابة",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "FakeFriends",
+    "description": "Shows fake friends and friend requests in your own client only; nothing is sent to Discord • يعرض أصدقاء وطلبات صداقة وهمية عندك فقط، ولا يُرسل شيء لديسكورد",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "FakeNitro",
+    "description": "Send any emoji and sticker without Nitro (as links that show as the real thing) and stream in Nitro quality • أرسل أي إيموجي وملصق بدون نيترو (كروابط تظهر كالأصل) وابثّ بجودة نيترو",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
+    "name": "FavoriteAnything",
+    "description": "Adds the GIF favorite star to images, image links and videos (Windows, x86-64 Linux, Android and iOS media viewer) • يضيف نجمة المفضلة للصور والروابط والفيديو",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "FireStoker",
+    "description": "Tracks people you pick: status and Rich Presence history, voice joins and moves, profile changes and messages • يتتبع أشخاصاً تختارهم: سجل الحالة والأنشطة والدخول الصوتي وتغييرات الملف والرسائل",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
+    "name": "FixEmbeds",
+    "description": "Rewrites X/Twitter, Instagram, TikTok, and custom links for working embeds • يصلح تضمينات روابط X وانستقرام وتيك توك",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "FollowUser",
+    "description": "Right-click someone to follow them in voice: you go where they go • اضغط بالزر الأيمن على شخص لتتبعه في الصوت: تنتقل معه أينما ذهب",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "FontChanger",
+    "description": "Change Discord's fonts on desktop or import a font on Android • يغيّر خطوط ديسكورد",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "ForceOwnerCrown",
+    "description": "Shows the owner crown next to the server owner's name, even in large servers • إظهار تاج المالك بجانب اسم صاحب السيرفر حتى في السيرفرات الكبيرة",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
+    "name": "FreeRooms",
+    "description": "A room finder in the top bar: lists the voice rooms in the open server where only the music bot is inside • باحث رومات في الشريط العلوي: يعرض الرومات الصوتية في السيرفر المفتوح اللي فيها بوت الأغاني بروحه",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
+    "name": "FriendsSince",
+    "description": "Shows when you became friends with someone • يعرض منذ متى أنت صديق لشخص ما",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
+    "name": "GameActivitySpoofer",
+    "description": "Shows a game you pick as your activity, or a queue of games in turn, with Discord's Game Time and Game Variety badge progress • يعرض لعبة تختارها كنشاطك أو قائمة ألعاب بالتناوب، مع تقدم شارتي وقت اللعب وتنوع الألعاب من ديسكورد",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "GameActivityToggle",
+    "description": "Adds a button next to Mute that turns your game activity on and off, with Spotify activity switches • زر بجانب كتم الصوت يشغّل ويوقف مشاركة نشاط الألعاب، مع مفاتيح مشاركة نشاط سبوتيفاي",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "GetPulled",
+    "description": "Pull User with any puller: set someone as the puller, then others get pulled into their voice channel and follow them • سحب لأي شخص: اختر الساحب ثم يُسحب الآخرون لقناته الصوتية ويتبعونه أينما انتقل",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "GifNames",
+    "description": "Names your GIFs so :name: in a message sends them, with a library of every name • سمّ صورك المتحركة وأرسلها بكتابة :الاسم:",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "GifPaste",
+    "description": "Puts a GIF chosen in the picker into the message box instead of sending it (Desktop) • يحط الصورة المتحركة في خانة الرسالة بدل إرسالها",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "GifShuffle",
+    "description": "Adds a button to the GIF picker that sends a random favorite GIF • زر في قائمة الصور المتحركة يرسل وحدة عشوائية من مفضلتك",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "GlobalBadges",
+    "description": "Shows user badges from other Discord client mods on profiles • يعرض شارات الأشخاص من برامج ديسكورد الأخرى",
+    "platform": "windows",
+    "format": "wasm",
+    "required": true
+  },
+  {
+    "name": "HideComposerButtons",
+    "description": "Hides extra buttons in the message bar (Gift, Voice Message, etc.) • يخفي الأزرار الزايدة في خانة الرسالة مثل الهدية والرسالة الصوتية",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "HideMessages",
+    "description": "Hide messages and DMs until you restart Discord • إخفاء الرسائل والمحادثات الخاصة حتى إعادة تشغيل ديسكورد",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
+    "name": "IgnoreCalls",
+    "description": "Silences incoming calls from people or DMs you pick, or every call • يكتم المكالمات من أشخاص تختارهم أو كل المكالمات",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "InvisibleDetector",
+    "description": "Marks people with ❗ who look offline but type, talk, react or post (possibly invisible) • يضع ❗ بجانب من يبدو غير متصل لكنه يكتب أو يتحدث أو يتفاعل (قد يكون مخفياً)",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "JumpToTop",
+    "description": "Adds a button to jump to the first message in a channel • زر للانتقال إلى أول رسالة في القناة",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
+    "name": "KeepRoomLimit",
+    "description": "Keeps the people/limit pill (like 06 / 12) on the voice room you are in • إبقاء عداد الأشخاص والحد (مثل 06 / 12) ظاهراً على الروم الصوتي اللي أنت فيه",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
+    "name": "MemberCount",
+    "description": "Shows how many members a server has, and how many are online, in its tooltip in the server list • يعرض عدد أعضاء السيرفر والمتصلين في تلميحه",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "MessageDeleter",
+    "description": "Deletes your own messages in a channel or DM, with date filters, presets and a stop button • حذف رسائلك في قناة أو محادثة خاصة مع فلترة بالتاريخ وزر إيقاف",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "MessageLatency",
+    "description": "Marks messages that took long to send with a clock in their header • يعلّم الرسائل اللي تأخر إرسالها بساعة صغيرة",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "MessageLinkEmbeds",
+    "description": "Adds a preview under messages that link another message • يضيف معاينة تحت الرسائل التي فيها رابط لرسالة أخرى",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
+    "name": "MessageLogger",
+    "description": "Keeps deleted messages on screen in red and shows what edited messages said before • يبقي الرسائل المحذوفة ظاهرة بالأحمر ويعرض النص قبل التعديل",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
+    "name": "MessageLoggerEnhanced",
+    "description": "Logs deleted, edited and ghost-ping messages, saved across restarts, with a Logs window, search and ignore lists • يسجل الرسائل المحذوفة والمعدلة والمنشن المخفي ويحفظها بعد إعادة التشغيل مع نافذة سجلات وبحث وقوائم تجاهل",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "MessageTags",
+    "description": "Saves text as tags that /name sends or a shortcut types, managed with /tags • ردود جاهزة تكتبها بكلمة قصيرة",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "MoreQuickReactions",
+    "description": "Shows more quick reactions in the message hover bar • تفاعلات سريعة أكثر في شريط الرسالة",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "NewGuildSettings",
+    "description": "Automatically applies mute and notification settings when joining new servers • يطبّق إعدادات الكتم والتنبيهات تلقائياً عند دخول سيرفر جديد",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "NoAccidentalCalls",
+    "description": "Hides the call buttons at the top of a DM, so a stray tap can't ring someone • يخفي أزرار الاتصال أعلى الخاص عشان ما تتصل بالغلط",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "NoAds",
+    "description": "Hides Nitro, Shop and Quests in the DM list and the Gift button in the message box • يخفي نيترو والمتجر والمهام في قائمة الخاص وزر الهدية",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "NoAnimations",
+    "description": "Turns off various Discord animations (Desktop) • يطفي حركات ديسكورد",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "NoBlockedMessages",
+    "description": "Hides messages from blocked (and optionally ignored) users completely • يخفي رسائل المحظورين بالكامل",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "NoF1",
+    "description": "Stops F1 from opening Discord's help page (Desktop) • يمنع F1 من فتح صفحة المساعدة",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "NoPendingCount",
+    "description": "Hides the badge counts of incoming friend requests and message requests (Desktop) • يخفي عدد طلبات الصداقة والرسائل المعلقة",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "NoProfileThemes",
+    "description": "Strips profile themes, effects, avatar decorations, and name styles • يشيل ثيمات وتأثيرات البروفايل وزينة الصور",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "NoReplyMention",
+    "description": "Replies without pinging the author; @mentions you type still ping • الرد بدون تنبيه صاحب الرسالة",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
+    "name": "NotificationVolume",
+    "description": "Plays notification, call and other app sounds quieter • يخفض صوت التنبيهات والمكالمات",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "NotifyUserChanges",
+    "description": "Notifies you when people you pick change their status or voice channel, from their right-click menu • ينبهك عندما يغيّر أشخاص تختارهم حالتهم أو قناتهم الصوتية، من قائمة الزر الأيمن",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "NoTrack",
+    "description": "Blocks Discord's analytics and client metrics reports (/science, /track, /metrics/v2) • منع تقارير التتبع والتحليلات ومقاييس الأداء",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
+    "name": "PermanentUnmute",
+    "description": "Keeps chosen members unmuted or undeafened: a server mute or deafen on them is undone at once • يبقي أعضاء تختارهم بدون كتم: أي كتم أو كتم سماعة من السيرفر يُلغى فوراً",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "PinDMs",
+    "description": "Pin private channels and group DMs into collapsible colored categories • ثبّت محادثاتك الخاصة في أقسام ملونة",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "PlainFolderIcons",
+    "description": "Shows a plain folder icon on collapsed server folders instead of their servers' icons (Desktop) • أيقونة مجلد عادية بدل أيقونات السيرفرات",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "PlatformIndicators",
+    "description": "Shows which devices people are on (desktop, mobile, web, console) after their names • يعرض الأجهزة التي يستخدمها الأشخاص (كمبيوتر، جوال، متصفح، جهاز ألعاب) بجانب أسمائهم",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "PluginBackpack",
+    "description": "Puts the plugin buttons next to Mute in one backpack: a click opens them, a right-click picks which go in • يجمع أزرار الإضافات اللي جنب المايك في شنطة وحدة: الضغط يفتحها، والضغط باليمين تختار وش تحط فيها",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
+    "name": "PrevNames",
+    "description": "Shows anyone's earlier usernames from the Crow bot, from their right-click menu • يعرض الأسماء السابقة لأي مستخدم عبر بوت Crow من قائمة الزر الأيمن",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
+    "name": "PullUser",
+    "description": "Right-click people to add them to your pull list: they are moved into your voice channel whenever you switch • اضغط بالزر الأيمن على أشخاص لإضافتهم لقائمة السحب فيُنقلون لقناتك الصوتية كلما انتقلت",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "Questify",
+    "description": "Notifies you of new and finished quests, and hides the ones you don't want • ينبهك بالمهام الجديدة والمنتهية ويخفي اللي ما تبيها",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "QuickDelete",
+    "description": "Adds a message action that deletes your message without asking to confirm • يحذف رسالتك من قائمة الرسالة بدون نافذة تأكيد",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "QuickMention",
+    "description": "Adds Quick Mention to the message menu • يضيف منشن سريع لقائمة الرسالة",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "ReadAll",
+    "description": "Adds a button under Home in the server list that marks every server as read (Desktop) • زر تحت الرئيسية يعلّم كل السيرفرات كمقروءة",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "ResoBadges",
+    "description": "Resocord supporter badges on profiles and in the badge window • شارات داعمي Resocord في البروفايل ونافذة الشارات",
+    "platform": "windows",
+    "format": "js",
+    "hidden": true,
+    "required": true
+  },
+  {
+    "name": "ResoStore",
+    "description": "Reso Store in the DM list under Quests: packages, suggestions and support, sent to the Reso Store bot • ريسو ستور في قائمة الرسائل تحت المهام: الباقات والاقتراحات والدعم، تُرسل لبوت ريسو ستور",
+    "platform": "windows",
+    "format": "js",
+    "hidden": true,
+    "required": true
+  },
+  {
+    "name": "ReverseImageSearch",
+    "description": "Searches the web for an image in a message, from the message menu • يبحث عن صورة الرسالة في الويب",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "ReviewDB",
+    "description": "Read and write ReviewDB reviews of users and servers from their right-click menu • قراءة وكتابة مراجعات ReviewDB للمستخدمين والسيرفرات من قائمة الزر الأيمن",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "SendAndForget",
+    "description": "Stays in the current channel after forwarding a message to one channel or DM (Desktop) • يبقيك في نفس الروم بعد إعادة توجيه رسالة",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "SendTimestamps",
+    "description": "Turns a time in backticks, like `13:37` or `1:37pm`, into a Discord timestamp when you send it • يحوّل الوقت بين علامتي ` مثل `13:37` لوقت ديسكورد",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "ServerListIndicators",
+    "description": "Shows online friend and server counts under Home in the desktop server list • يعرض عدد الأصدقاء المتصلين والسيرفرات تحت الرئيسية",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "SessionNotifier",
+    "description": "Notifies you when your account signs in on a new device • ينبهك إذا انفتح حسابك في جهاز جديد",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "ShowHiddenChannels",
+    "description": "Shows the channels you can't open in the channel list, locked, with what can be known about them • يُظهر القنوات المخفية عنك في قائمة القنوات مقفلة مع ما يمكن معرفته عنها",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "ShowHiddenThings",
+    "description": "Shows moderator-only things to everyone: timeout icons in chat, \"invites paused\" on servers and a member mod view • يعرض ما يراه المشرفون فقط: أيقونة الإسكات في المحادثة و\"الدعوات متوقفة\" وعرض المشرف للعضو",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
+    "name": "ShowID",
+    "description": "A user's ID with a copy button in their profile card, coming with the profile update • معرّف المستخدم مع زر نسخ داخل بطاقة البروفايل، قريباً مع تحديث البروفايل",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "ShowMessageEmbeds",
+    "description": "Shows embeds for links that don't have one, and hides embeds you don't want, from the message menu • يظهر التضمين للروابط التي بلا تضمين ويخفي التضمين من قائمة الرسالة",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
+    "name": "ShowMeYourName",
+    "description": "Shows people's usernames next to their nicknames and display names • يعرض اسم المستخدم بجانب اللقب والاسم الظاهر",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "ShowTimeoutDuration",
+    "description": "Shows remaining timeout duration beside usernames • يعرض باقي مدة التايم أوت بجانب الاسم",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "SilentDelete",
+    "description": "Deletes your messages \"silently\": message loggers see a placeholder instead of your text • حذف رسائلك بصمت: برامج تسجيل الرسائل ترى نصاً بديلاً بدلاً من رسالتك",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
+    "name": "SilentEdit",
+    "description": "Edits your messages \"silently\": no (edited) tag, and message loggers never see the old text • تعديل رسائلك بصمت: بدون علامة (معدلة) ولا ترى برامج تسجيل الرسائل النص القديم",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "SilentMessageToggle",
+    "description": "Sends messages without notifying anyone, always or when they start with a prefix • يرسل الرسائل بدون تنبيه، دائماً أو ببادئة",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "SilentTyping",
+    "description": "Hides that you are typing, everywhere or per chat, with a button in the message box • إخفاء \"يكتب الآن\" في كل مكان أو لكل محادثة مع زر في مربع الكتابة",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "SpoilerMode",
+    "description": "Adds a toggle to automatically spoiler everything you send • زر يخلي كل اللي ترسله سبويلر",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "SpotifyControls",
+    "description": "A Spotify player above your account: song, progress, play/pause, skip, shuffle, repeat, seek and volume • مشغل سبوتيفاي فوق حسابك: الأغنية والتقدم والتشغيل والتخطي والعشوائي والتكرار والتقديم والصوت",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "SpotifyCrack",
+    "description": "Free Listen Along, no Spotify auto-pause in voice, and Spotify activity kept while idle • الاستماع مع الأصدقاء بدون بريميوم، بدون إيقاف سبوتيفاي التلقائي في الصوت، وإبقاء نشاط سبوتيفاي وقت الخمول",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "StaffVoiceAlert",
+    "description": "Alerts you when a listed staff member joins your voice channel • تنبيه عند دخول مشرف إلى قناتك الصوتية",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
+    "name": "StreamCodecSelector",
+    "description": "Choose preferred video and audio codecs and a fallback video codec for streams • اختر ترميز الفيديو والصوت للبث",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "StreamJoinAnimation",
+    "description": "Plays the stream intro with its subtitle when you open a listed person's stream • يشغّل مقدمة البث مع ترجمتها عند فتحك بث شخص من القائمة",
+    "platform": "windows",
+    "format": "js",
+    "required": true
+  },
+  {
+    "name": "Surveillance",
+    "description": "A local live log of people and servers you pick: messages, edits, deletes, voice, status, activities and profile changes • سجل محلي مباشر لأشخاص وسيرفرات تختارهم: الرسائل والتعديل والحذف والصوت والحالة والأنشطة وتغييرات الملف",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "TapTap",
+    "description": "Double-tap a message to reply, or your own to edit • ضغطتين على رسالة للرد، أو على رسالتك للتعديل",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "TextReplace",
+    "description": "Rewrites your outgoing messages by find and replace rules • يعدّل رسائلك قبل الإرسال بقواعد بحث واستبدال",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "Translate",
+    "description": "Translates messages from the message menu, or every message in selected channels, using Kagi or Google • يترجم الرسائل من قائمة الرسالة أو كل رسائل رومات تختارها",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "TypingIndicator",
+    "description": "Shows a typing icon at the end of a channel's row in the channel list while someone types in it (Desktop Phoenix on Windows) • أيقونة كتابة بجانب الروم لما أحد يكتب فيه",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "UnsuppressEmbeds",
+    "description": "Suppresses or unsuppresses embeds on messages from the message menu • يخفي أو يرجع تضمينات الرسائل من قائمة الرسالة",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "UserVoiceShow",
+    "description": "Shows a speaker after the names of people in a voice channel, and their channel from the right-click menu • يعرض سماعة بجانب أسماء من في قناة صوتية، وقناتهم من قائمة الزر الأيمن",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "ValidUser",
+    "description": "Fixes mentions of people Phoenix hasn't loaded showing up as @unknown-user • يصلح منشن الأشخاص اللي يظهرون @unknown-user",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "vAnalyzer",
+    "description": "Checks links and invites in messages for scams and phishing • يفحص الروابط والدعوات في الرسائل بحثاً عن الاحتيال والتصيد",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
+    "name": "ViewIcons",
+    "description": "Lets you copy and save avatars opened in the media viewer (Desktop) • انسخ واحفظ الصور الشخصية من عارض الصور",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "ViewRaw",
+    "description": "Opens a message's raw text and JSON in a viewer • يفتح نص الرسالة الخام وبياناتها",
+    "platform": "windows",
+    "format": "wasm"
+  },
+  {
+    "name": "VoiceChannelLog",
+    "description": "Logs your voice channel: joins, leaves, moves, server mutes, cameras, screenshares, activities and soundboard • يسجل ما يحدث في قناتك الصوتية: الدخول والخروج والكتم والكاميرا ومشاركة الشاشة والأنشطة والأصوات",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "VoiceChatUtilities",
+    "description": "Right-click a voice channel to mention, disconnect, mute, deafen or move everyone in it • اضغط بالزر الأيمن على قناة صوتية لمنشن أو فصل أو كتم أو نقل كل من فيها",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "VoiceDownload",
+    "description": "Adds a download to voice messages: it opens the recording in your browser, like Classic • يضيف تنزيل الرسائل الصوتية: يفتح التسجيل في المتصفح",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "VoiceLock",
+    "description": "Right-click a voice channel to lock onto it: when you're moved out of it, you're put back • اضغط بالزر الأيمن على قناة صوتية لتثبيت نفسك فيها: إذا نُقلت منها ترجع لها",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "VoiceMessages",
+    "description": "Send an audio file as a voice message: press the microphone in the message box, attach the file and send • أرسل ملفاً صوتياً كرسالة صوتية: اضغط الميكروفون في مربع الكتابة ثم أرفق الملف وأرسل",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  },
+  {
+    "name": "WhatsNew",
+    "description": "What's new in Resocord Platinum and its plugins: new, improved and fixed • الجديد في ريسوكورد بلاتينيوم وإضافاته: الجديد والتحسينات والإصلاحات",
+    "platform": "windows",
+    "format": "js",
+    "hidden": true,
+    "required": true
+  },
+  {
+    "name": "WhosWatching",
+    "description": "Shows who is watching your stream: a count and names above the account row, and the full list from a button • يعرض من يشاهد بثك: العدد والأسماء فوق صف الحساب والقائمة كاملة من زر",
+    "platform": "windows",
+    "format": "js",
+    "recommended": true
+  }
+]
