@@ -202,12 +202,6 @@
     "format": "wasm"
   },
   {
-    "name": "FireStoker",
-    "description": "Tracks people you pick: status and Rich Presence history, voice joins and moves, profile changes and messages • يتتبع أشخاصاً تختارهم: سجل الحالة والأنشطة والدخول الصوتي وتغييرات الملف والرسائل",
-    "platform": "windows",
-    "format": "js"
-  },
-  {
     "name": "FixEmbeds",
     "description": "Rewrites X/Twitter, Instagram, TikTok, and custom links for working embeds • يصلح تضمينات روابط X وانستقرام وتيك توك",
     "platform": "windows",
