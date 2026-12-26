@@ -3,6 +3,7 @@
   "plugins": {
     "AnonymiseFileNames": 637263484,
     "AntiLog": 2915079181,
+    "AutoDisconnectAndAutoMute": 1769033147,
     "BetterActivities": 2820204652,
     "BetterBlockedUsers": 644602905,
     "BetterNotifications": 1757114856,
@@ -59,13 +60,14 @@
     "VoiceDownload": 3448094111,
     "VoiceLock": 964610099,
     "VoiceMessages": 2843272146,
-    "WhatsNew": 2144365194,
+    "WhatsNew": 2670840538,
     "WhosWatching": 1923456459,
     "vAnalyzer": 2646017032
   },
   "plugin_versions": {
     "AnonymiseFileNames": "1.6.1",
     "AntiLog": "1.6.4",
+    "AutoDisconnectAndAutoMute": "1.6.15",
     "BetterActivities": "1.6.8",
     "BetterBlockedUsers": "1.6.2",
     "BetterNotifications": "1.6.4",
@@ -122,7 +124,7 @@
     "VoiceDownload": "1.6.3",
     "VoiceLock": "1.6.4",
     "VoiceMessages": "1.6.3",
-    "WhatsNew": "1.6.20",
+    "WhatsNew": "1.6.21",
     "WhosWatching": "1.6.1",
     "vAnalyzer": "1.6.4",
     "AlwaysExpandRoles": "1.0.0",

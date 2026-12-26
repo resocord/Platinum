@@ -25,6 +25,12 @@
     "recommended": true
   },
   {
+    "name": "AutoDisconnectAndAutoMute",
+    "description": "Automatically disconnect, mute or deafen someone you pick from voice channels • فصل أو كتم أو تسكير سماعة شخص تختاره من رومات الصوت تلقائياً",
+    "platform": "windows",
+    "format": "js"
+  },
+  {
     "name": "BetterActivities",
     "description": "Shows activity icons in the member list and all of someone's activities from their right-click menu • يعرض أيقونات الأنشطة في قائمة الأعضاء وكل أنشطة الشخص من قائمة الزر الأيمن",
     "platform": "windows",
@@ -223,7 +229,8 @@
     "name": "FriendsSince",
     "description": "Shows when you became friends with someone • يعرض منذ متى أنت صديق لشخص ما",
     "platform": "windows",
-    "format": "js"
+    "format": "js",
+    "hidden": true
   },
   {
     "name": "GameActivitySpoofer",
@@ -688,7 +695,7 @@
   },
   {
     "name": "UserVoiceShow",
-    "description": "Shows a speaker after the names of people in a voice channel, and their channel from the right-click menu • يعرض سماعة بجانب أسماء من في قناة صوتية، وقناتهم من قائمة الزر الأيمن",
+    "description": "Shows a speaker after the names of people in a voice channel; hover it for their room, click it to open the room • يعرض سماعة بجانب أسماء من في قناة صوتية؛ مرّر عليها لترى غرفتهم واضغطها لفتح الغرفة",
     "platform": "windows",
     "format": "js",
     "recommended": true
